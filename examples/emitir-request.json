@@ -1,0 +1,36 @@
+{
+  "natureza_operacao": "Venda de mercadoria",
+  "numero": 10,
+  "serie": 1,
+  "consumidor_final": true,
+  "destinatario": {
+    "documento": "12345678909",
+    "nome": "Cliente Exemplo",
+    "indicador_ie": 9,
+    "email": "customer@example.com",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "100",
+      "bairro": "Centro",
+      "codigo_municipio": "3550308",
+      "municipio": "Sao Paulo",
+      "uf": "SP",
+      "cep": "01001000"
+    }
+  },
+  "itens": [
+    {
+      "codigo": "SKU-1",
+      "descricao": "Camiseta algodao",
+      "ncm": "61091000",
+      "unidade": "UN",
+      "quantidade": 2,
+      "valor_unitario": 49.9,
+      "origem": 0
+    }
+  ],
+  "pagamento": {
+    "t_pag": "15"
+  },
+  "informacoes_complementares": "Pedido de exemplo. Sem valor fiscal."
+}

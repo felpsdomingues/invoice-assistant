@@ -1,0 +1,39 @@
+{
+    "name": "demo/invoice-engine",
+    "description": "Brazilian NF-e (model 55) electronic invoice engine with an HTTPS API — phase A, tax-authority test environment.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-dom": "*",
+        "ext-gd": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-soap": "*",
+        "ext-zlib": "*",
+        "nfephp-org/sped-da": "^1.1",
+        "nfephp-org/sped-nfe": "^5.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "InvoiceEngine\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "InvoiceEngine\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "start": "php -S 0.0.0.0:8741 -t public public/index.php",
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

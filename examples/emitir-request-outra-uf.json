@@ -1,0 +1,32 @@
+{
+  "natureza_operacao": "Venda de mercadoria",
+  "numero": 11,
+  "destinatario": {
+    "documento": "12345678909",
+    "nome": "Cliente de outro estado",
+    "indicador_ie": 9,
+    "endereco": {
+      "logradouro": "Avenida Atlantica",
+      "numero": "500",
+      "bairro": "Copacabana",
+      "codigo_municipio": "3304557",
+      "municipio": "Rio de Janeiro",
+      "uf": "RJ",
+      "cep": "20040020"
+    }
+  },
+  "itens": [
+    {
+      "codigo": "SKU-1",
+      "descricao": "Camiseta algodao",
+      "ncm": "61091000",
+      "unidade": "UN",
+      "quantidade": 1,
+      "valor_unitario": 80,
+      "origem": 0
+    }
+  ],
+  "pagamento": {
+    "t_pag": "15"
+  }
+}
